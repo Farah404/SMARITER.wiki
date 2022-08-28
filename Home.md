@@ -22,7 +22,10 @@ Les utilisateurs sont des clients ou adhérents en fonction de la nature de l’
 > > * Demander le transport et la livraison d’un colis
 > > * Une traçabilité de la transaction est émise (par exemple : débit et crédit des comptes respectifs des protagonistes, preuve de l’acte de transport, bon d’achat, bilan de l’économie carbonne, ...).
 
-Un utilisateur peut être à la fois un CONSUMER et un PROVIDER. 
-Votre organisation se rémunèrera par un pourcentage acquis sur les transactions ou par un somme fixe pour chaque transaction, en fonction de l’organisation concernée.
-Projet à développer : vous devez définir quel est le « blason » de votre organisation, ses valeurs, ses cibles et définir le catalogue de services en BackOffice aux ADMINISTRATEURS ainsi qu’aux organisations et en Front Office aux utilisateurs pour assurer la mise en place du système d’informations nécessaire.
-**L’inventaire des services n’est pas nécessairement intégralement développé au cours de ce projet 3.**
+> * Un utilisateur peut être à la fois un CONSUMER et un PROVIDER. 
+
+> * Votre organisation se rémunèrera par un pourcentage acquis sur les transactions ou par un somme fixe pour chaque transaction, en fonction de l’organisation concernée.
+
+> * Projet à développer : vous devez définir quel est le « blason » de votre organisation, ses valeurs, ses cibles et définir le catalogue de services en BackOffice aux ADMINISTRATEURS ainsi qu’aux organisations et en Front Office aux utilisateurs pour assurer la mise en place du système d’informations nécessaire.
+
+> * **L’inventaire des services n’est pas nécessairement intégralement développé au cours de ce projet 3.**
